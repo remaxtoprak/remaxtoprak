@@ -85,6 +85,7 @@ const FOOTER = `<footer>
         ${[['gptw_logo.png', 'Great Place to Work Certified 2025 Türkiye'], ['isverenler_logo.png', 'En İyi İşverenler – Innovation by All, Türkiye 2024'], ['GPTW-eniyi-isverenler-kadin-logo.jpg', 'En İyi İşverenler – Women, Türkiye 2024'], ['peryon--badge-post.png', 'PERYON İnsana Değer Ödülleri – Bağlılık ve Kültürel Dönüşüm KOBİ Ödülü'], ['peryon-odul-2.png', 'PERYON İnsana Değer Ödülleri – Dijital Dönüşüme Liderlik KOBİ Ödülü']].map(([f, t]) => '<figure><img src="https://remax.com.tr/' + f + '" alt="' + t + '" title="' + t + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>').join('')}
       </div>
     </div>
+    <p class="ft-legal">RE/MAX Toprak, <b>TURUNÇ YAZILIM VE EMLAK LİMİTED ŞİRKETİ</b> tarafından işletilmektedir.<br>Barış Mah. Ali Çebi Cad. Beytown Bey Town Apartmanı No: 44 İç Kapı No: 1 Beylikdüzü / İstanbul · Beylikdüzü Vergi Dairesi · VKN: 8721481189 · Sabit hat: <a href="tel:+902128792828">+90 212 879 28 28</a> · E-posta: <a href="mailto:info@remaxtoprak.com">info@remaxtoprak.com</a></p>
     <p class="ft-tm">RE/MAX, RE/MAX balonu ve tasarımı, RE/MAX Collection ve RE/MAX Commercial, RE/MAX International'ın tescilli ticari markalarıdır. Türkiye ve KKTC'deki marka hakları RE/MAX Türkiye'ye aittir; izinsiz kullanılamaz.</p>
     <div class="foot-bottom">
       <div>
@@ -140,6 +141,7 @@ const CSS = `
 .ft-card b{display:block;font-size:15px}
 .ft-card em{display:block;font-style:normal;font-size:13px;color:#cfd8f3}
 .ft-tm{margin:36px 0 0;font-size:12px;line-height:1.6;color:#8f9cc0;max-width:900px}
+.ft-legal{margin:36px 0 0;font-size:13px;line-height:1.7;color:#c9d2ea;max-width:960px}.ft-legal b{color:#fff;font-weight:600}.ft-legal a{color:inherit;text-decoration:underline;text-underline-offset:2px}.ft-legal+.ft-tm{margin-top:14px}
 .ft-follow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .ft-follow span{font-size:12px;color:#9db9ea;margin-right:4px}
 .ft-follow a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;border:1px solid rgba(255,255,255,.2)}
